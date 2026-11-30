@@ -51,7 +51,7 @@ pipeline {
             post {
                 success {
                     echo 'Build for Prod is successful'
-                    recordIssues ( sourceCodeRetention: 'LAST_BUILD', tools: [pmdParser(pattern: '**/pmd.xml')])
+                    recordIssues sourceCodeRetention: 'LAST_BUILD', tools: [pmdParser(pattern: '**/pmd.xml')]
                     }
                 }
             }
