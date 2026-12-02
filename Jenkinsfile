@@ -44,7 +44,7 @@ pipeline {
                 expression { params.ENV == 'Prod' }
             }
             steps {
-                git 'https://github.com/sundareswaran0101/Parameter_Jenkins1.git'
+                git 'https://github.com/sonal0409/DevOpsCodeDemo.git'
                 sh 'mvn compile'
                 sh 'mvn pmd:pmd'
             }
